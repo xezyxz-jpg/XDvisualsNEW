@@ -3,7 +3,7 @@
   "id": "xdvisuals",
   "version": "${version}",
   "name": "XDvisuals",
-  "environment": "*",
+  "environment": "client",
   "entrypoints": {
     "client": [
       "ru.haron.Haron"
@@ -15,7 +15,8 @@
   "depends": {
     "fabricloader": ">=0.15.0",
     "minecraft": "1.21.4",
-    "java": ">=21"
+    "java": ">=21",
+    "fabric-api": "0.119.4+1.21.4"
   },
   "description": "Client-side visuals and cosmetics for Minecraft 1.21.4, based on Haron.",
   "authors": [
